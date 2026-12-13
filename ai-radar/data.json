@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T13:41:14.015228+00:00",
+  "generated_at": "2026-12-13T11:40:32.972172+00:00",
   "stats": {
-    "total": 158,
+    "total": 160,
     "papers": 30,
-    "projects": 55,
+    "projects": 53,
     "news": 35,
-    "discussions": 38,
+    "discussions": 42,
     "spotlight": 12
   },
   "entries": [
@@ -22,115 +22,6 @@
         "spotlight"
       ],
       "spotlight": true
-    },
-    {
-      "id": "3f72b30c483a",
-      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "url": "https://huggingface.co/papers/2612.17181",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, ap",
-      "authors": [],
-      "tags": [
-        " embodied",
-        "agent",
-        "fine-tuning",
-        "generative",
-        "robot",
-        "spotlight",
-        "world model"
-      ],
-      "spotlight": true,
-      "upvotes": 0
-    },
-    {
-      "id": "ef341cb07e00",
-      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-      "url": "https://huggingface.co/papers/2612.08451",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting ",
-      "authors": [],
-      "tags": [
-        "agent",
-        "multimodal",
-        "planning",
-        "spotlight"
-      ],
-      "spotlight": true,
-      "upvotes": 0
-    },
-    {
-      "id": "ec763b01fc8d",
-      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
-      "url": "https://huggingface.co/papers/2611.40844",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulat",
-      "authors": [],
-      "tags": [
-        "agent",
-        "llm",
-        "multimodal",
-        "reasoning",
-        "spotlight"
-      ],
-      "spotlight": true,
-      "upvotes": 0
-    },
-    {
-      "id": "831e38e5d830",
-      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
-      "url": "https://huggingface.co/papers/2612.09231",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D moda",
-      "authors": [],
-      "tags": [
-        "foundation model",
-        "multimodal",
-        "spotlight"
-      ],
-      "spotlight": true,
-      "upvotes": 0
-    },
-    {
-      "id": "a87a400e84b1",
-      "title": "Preserving Task Principles in Recursive Self-Play",
-      "url": "https://huggingface.co/papers/2612.14114",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid rea",
-      "authors": [],
-      "tags": [
-        "reasoning",
-        "spotlight"
-      ],
-      "spotlight": true,
-      "upvotes": 0
-    },
-    {
-      "id": "29048c88facf",
-      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
-      "url": "https://huggingface.co/papers/2612.15230",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
-      "authors": [],
-      "tags": [
-        "agent",
-        "planning",
-        "spotlight",
-        "zero-shot"
-      ],
-      "spotlight": true,
-      "upvotes": 0
     },
     {
       "id": "b2c8eb56906a",
@@ -161,12 +52,121 @@
       "spotlight": true
     },
     {
+      "id": "3f72b30c483a",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, ap",
+      "authors": [],
+      "tags": [
+        " embodied",
+        "agent",
+        "fine-tuning",
+        "generative",
+        "robot",
+        "spotlight",
+        "world model"
+      ],
+      "spotlight": true,
+      "upvotes": 0
+    },
+    {
+      "id": "ef341cb07e00",
+      "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+      "url": "https://huggingface.co/papers/2612.08451",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting ",
+      "authors": [],
+      "tags": [
+        "agent",
+        "multimodal",
+        "planning",
+        "spotlight"
+      ],
+      "spotlight": true,
+      "upvotes": 0
+    },
+    {
+      "id": "ec763b01fc8d",
+      "title": "JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces",
+      "url": "https://huggingface.co/papers/2611.40844",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "Personal intelligence agents aim to support users across daily-life tasks by learning their preferences, routines, needs, and emotional states from long-term interaction. They are expected to anticipate user needs, surface help proactively, and infer preferences a user has never explicitly articulat",
+      "authors": [],
+      "tags": [
+        "agent",
+        "llm",
+        "multimodal",
+        "reasoning",
+        "spotlight"
+      ],
+      "spotlight": true,
+      "upvotes": 0
+    },
+    {
+      "id": "831e38e5d830",
+      "title": "OmniDiMM: Bridging 1D, 2D, and 3D with Any-to-Any Multimodal Modeling",
+      "url": "https://huggingface.co/papers/2612.09231",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D moda",
+      "authors": [],
+      "tags": [
+        "foundation model",
+        "multimodal",
+        "spotlight"
+      ],
+      "spotlight": true,
+      "upvotes": 0
+    },
+    {
+      "id": "a87a400e84b1",
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting for continued adherence to the principles governing valid rea",
+      "authors": [],
+      "tags": [
+        "reasoning",
+        "spotlight"
+      ],
+      "spotlight": true,
+      "upvotes": 0
+    },
+    {
+      "id": "29048c88facf",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "url": "https://huggingface.co/papers/2612.15230",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieva",
+      "authors": [],
+      "tags": [
+        "agent",
+        "planning",
+        "spotlight",
+        "zero-shot"
+      ],
+      "spotlight": true,
+      "upvotes": 0
+    },
+    {
       "id": "bf1d7a7e3cbe",
       "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
       "url": "https://huggingface.co/papers/2612.16118",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to amb",
       "authors": [],
       "tags": [
@@ -183,7 +183,7 @@
       "url": "https://huggingface.co/papers/2612.16496",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora",
       "authors": [],
       "tags": [
@@ -196,22 +196,24 @@
       "upvotes": 0
     },
     {
-      "id": "520b05f45df5",
-      "title": "login?return_to=%2FBaaRai%2FARTEX\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1410961834,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FBaaRai%2FARTEX\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1410961834,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "e4c1d229270b",
+      "title": "login?return_to=%2FQwenLM%2FQwen3-VL\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:849239437,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FQwenLM%2FQwen3-VL\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:849239437,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "date": "2026-12-13",
+      "summary": "Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.",
       "authors": [
-        "login?return_to=%2FBaaRai%2FARTEX\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1410961834,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FQwenLM%2FQwen3-VL\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:849239437,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
+        "large language model",
+        "multimodal",
         "spotlight",
-        "Go"
+        "Jupyter Notebook"
       ],
       "spotlight": true,
-      "stars_today": "1,501"
+      "stars_today": "4"
     },
     {
       "id": "7e527d9e0fdc",
@@ -483,20 +485,6 @@
       "spotlight": false
     },
     {
-      "id": "4a1066ca087d",
-      "title": "LLMs asked to forecast the Nasdaq-100 mostly repeat yesterday's move",
-      "url": "https://blog.aperiodic.io/p/quant-reads-weekly-3-llm-forecasts-extrapolate",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-11",
-      "summary": "Points: 2, Comments: 1",
-      "authors": [],
-      "tags": [
-        "llm"
-      ],
-      "spotlight": false
-    },
-    {
       "id": "58572395e813",
       "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
       "url": "https://www.qbitai.com/2026/12/516558.html",
@@ -504,18 +492,6 @@
       "category": "news",
       "date": "2026-12-11",
       "summary": "“部分前沿研究能力超出预期”",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "70cdafc1312d",
-      "title": "OmAI联汇赵天成：从云端深度思考到端侧毫秒级响应，物理AI需要重构大脑架构｜MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516452.html",
-      "source": "rss-量子位",
-      "category": "news",
-      "date": "2026-12-11",
-      "summary": "通用智能正在从屏幕走向物理世界",
       "authors": [],
       "tags": [],
       "spotlight": false
@@ -533,59 +509,6 @@
       "spotlight": false
     },
     {
-      "id": "3e386e46298e",
-      "title": "Show HN: Box2D v3 fluids via liquidfun in WASM SIMD and workers",
-      "url": "https://birchlabs.co.uk/mizuha-cosmos/",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-11",
-      "summary": "Points: 7, Comments: 3",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "e8bcf3682467",
-      "title": "Show HN: I audited 100 top domains' robots.txt and /llms.txt (CSV, script)",
-      "url": "https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-11",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [
-        "llm",
-        "robot"
-      ],
-      "spotlight": false
-    },
-    {
-      "id": "c090907c032c",
-      "title": "Show HN: Plug – a coordination primitive for AI that adapts to you",
-      "url": "https://github.com/nikhilshinday/plug",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-11",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "8443e3c4846e",
-      "title": "Sovereign EU LLM gateway that even lawyers, doctors and priests can use",
-      "url": "https://www.noirdoc.de/en/",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-11",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [
-        "llm"
-      ],
-      "spotlight": false
-    },
-    {
       "id": "0d3faffea21e",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
@@ -598,18 +521,6 @@
       "spotlight": false
     },
     {
-      "id": "70785a9ed7d9",
-      "title": "Why Aren't Mammals Green?",
-      "url": "https://thekidshouldseethis.com/post/why-arent-mammals-green",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-11",
-      "summary": "Points: 2, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
       "id": "0e3a69639d6a",
       "title": "Why dim software factories are the way forward",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -617,18 +528,6 @@
       "category": "news",
       "date": "2026-12-11",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "be57525191c4",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "source": "rss-量子位",
-      "category": "news",
-      "date": "2026-12-11",
-      "summary": "接入1.5万插件",
       "authors": [],
       "tags": [],
       "spotlight": false
@@ -670,18 +569,6 @@
       "spotlight": false
     },
     {
-      "id": "eb228866c021",
-      "title": "智己压轴旗舰33.98万开卖，后轮转向也能交给AI了",
-      "url": "https://www.qbitai.com/2026/12/516470.html",
-      "source": "rss-量子位",
-      "category": "news",
-      "date": "2026-12-11",
-      "summary": "全系标配3颗激光雷达+英伟达Thor",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
       "id": "2a3f921404ca",
       "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
       "url": "https://www.qbitai.com/2026/12/516554.html",
@@ -706,45 +593,6 @@
       "spotlight": false
     },
     {
-      "id": "5fae90a583da",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "url": "https://www.qbitai.com/2026/12/516501.html",
-      "source": "rss-量子位",
-      "category": "news",
-      "date": "2026-12-11",
-      "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "b7c0b7552e10",
-      "title": "AI leaders say they want transparency – compute is a metric to start with",
-      "url": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "91d44571e8c3",
-      "title": "Agentic Video Motion Editing with Point Tracks",
-      "url": "https://huggingface.co/papers/2612.17336",
-      "source": "huggingface",
-      "category": "paper",
-      "date": "2026-12-12",
-      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v",
-      "authors": [],
-      "tags": [
-        "agent"
-      ],
-      "spotlight": false,
-      "upvotes": 0
-    },
-    {
       "id": "b4f316f1db74",
       "title": "Artificial Intelligence in Editing (2025)",
       "url": "https://digitalfilms.wordpress.com/2025/11/07/artificial-intelligence-in-editing/",
@@ -757,17 +605,209 @@
       "spotlight": false
     },
     {
-      "id": "06719cd866be",
-      "title": "Ask HN: Anyone using Agentic AI for business networking?",
-      "url": "https://news.ycombinator.com/item?id=50864296",
+      "id": "ba746755bce8",
+      "title": "Dario Amodei Says He Consults with His Horse to Make Important Decisions",
+      "url": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
       "source": "hacker-news",
       "category": "discussion",
       "date": "2026-12-12",
-      "summary": "Points: 2, Comments: 0",
+      "summary": "Points: 6, Comments: 2",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "ebe498e67bf2",
+      "title": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+      "url": "https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-12",
+      "summary": "Points: 4, Comments: 3",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "a5160f350993",
+      "title": "Goldman Sachs Plans to Cut Junior Hires by 10% Amid AI Push",
+      "url": "https://www.investors.com/news/goldman-sachs-ai-hiring-cuts-artificial-intelligence-dow-jones-bank-gs-stock/",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-12",
+      "summary": "Points: 4, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "aaf058b2998f",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "source": "rss-量子位",
+      "category": "news",
+      "date": "2026-12-12",
+      "summary": "纯代码Coding出有声视频",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "f5264b9b8691",
+      "title": "Scaling Agents",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-12",
+      "summary": "Points: 6, Comments: 0",
       "authors": [],
       "tags": [
         "agent"
       ],
+      "spotlight": false
+    },
+    {
+      "id": "889e73ae8b34",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-12",
+      "summary": "Points: 96, Comments: 40",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "2d91a3a44ad3",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "source": "rss-量子位",
+      "category": "news",
+      "date": "2026-12-12",
+      "summary": "把自家生态整闭环了…",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false
+    },
+    {
+      "id": "cbeef58848fa",
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "source": "rss-量子位",
+      "category": "news",
+      "date": "2026-12-12",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "25554eb32b53",
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "source": "rss-量子位",
+      "category": "news",
+      "date": "2026-12-12",
+      "summary": "机器人必须及时应对变化",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "9655566e217e",
+      "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 8, Comments: 1",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false
+    },
+    {
+      "id": "91d44571e8c3",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "url": "https://huggingface.co/papers/2612.17336",
+      "source": "huggingface",
+      "category": "paper",
+      "date": "2026-12-13",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and v",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false,
+      "upvotes": 0
+    },
+    {
+      "id": "a012eb7ba145",
+      "title": "All-uncensored-AI: Your own uncensored AI on your computer or phone. One",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 3, Comments: 1",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "7e1a03b03b08",
+      "title": "An assessment of MiniMax M4's safety and alignment",
+      "url": "https://www.vals.ai/blogs/minimax-m4-safety-and-alignment",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [
+        "alignment",
+        "safety"
+      ],
+      "spotlight": false
+    },
+    {
+      "id": "f39f9e1f9951",
+      "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
+      "url": "https://news.ycombinator.com/item?id=50874241",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 0",
+      "authors": [],
+      "tags": [
+        "llm"
+      ],
+      "spotlight": false
+    },
+    {
+      "id": "cc6a6a4098a4",
+      "title": "Ask HN: How to measure what a token-saving tool saves?",
+      "url": "https://news.ycombinator.com/item?id=50874373",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 12, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "61e09d45dd2d",
+      "title": "Ask HN: What do you feel when token reach limit?",
+      "url": "https://news.ycombinator.com/item?id=50873174",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 3",
+      "authors": [],
+      "tags": [],
       "spotlight": false
     },
     {
@@ -776,7 +816,7 @@
       "url": "https://huggingface.co/papers/2612.16400",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventiona",
       "authors": [],
       "tags": [
@@ -788,29 +828,27 @@
       "upvotes": 0
     },
     {
-      "id": "44c630838f24",
-      "title": "CS Empty Heart Syndrome",
-      "url": "https://news.ycombinator.com/item?id=50865270",
+      "id": "ddd39d7d3ac9",
+      "title": "BiLyrics: Listen and Translate",
+      "url": "https://github.com/t0ny-hk/bilyrics",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [],
       "spotlight": false
     },
     {
-      "id": "b44f2795e8e2",
-      "title": "Can a Frontier Agent Be a Critic for Early-Stage Open-Ended Research?",
-      "url": "https://derrickylj.github.io/blog/prophet/",
+      "id": "770009a45e85",
+      "title": "Captcha Solving APIaaS",
+      "url": "https://news.ycombinator.com/item?id=50875204",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
-      "tags": [
-        "agent"
-      ],
+      "tags": [],
       "spotlight": false
     },
     {
@@ -819,7 +857,7 @@
       "url": "https://huggingface.co/papers/2611.38678",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Current few-step autoregressive video world models are predominantly distilled with Distribution Matching Distillation (DMD) from bidirectional teachers, which are architecturally mismatched with their causal students. Causal teachers avoid this mismatch, yet they have so far yielded weaker students",
       "authors": [],
       "tags": [
@@ -830,12 +868,26 @@
       "upvotes": 0
     },
     {
+      "id": "9d2049d83fff",
+      "title": "Coding agents are still shipping your secrets: VS Code Marketplace",
+      "url": "https://www.legitsecurity.com/blog/your-coding-agents-are-still-shipping-your-secrets-the-state-of-the-vs-code-marketplace",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false
+    },
+    {
       "id": "8ae8af3a50d2",
       "title": "DONK: Multiplayer World Models with Generative World State",
       "url": "https://huggingface.co/papers/2612.17162",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an external state model. W",
       "authors": [],
       "tags": [
@@ -847,15 +899,17 @@
       "upvotes": 0
     },
     {
-      "id": "885f73cd7d36",
-      "title": "Darkmatter",
-      "url": "https://news.ycombinator.com/item?id=50865303",
+      "id": "2fa47506b40d",
+      "title": "EasyLLM – Pretrain LLMs easily using 3 YAML files",
+      "url": "https://github.com/noahdeangelis/EasyLLM",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 1",
       "authors": [],
-      "tags": [],
+      "tags": [
+        "llm"
+      ],
       "spotlight": false
     },
     {
@@ -864,7 +918,7 @@
       "url": "https://huggingface.co/papers/2612.16694",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Pretrained image editors process every image token at every denoising step. As a result, a local edit costs as much as a full redraw. We present SLICE (Sparse Localized Inference for Context-Aware Editing), which runs the editor only on the tokens selected for an edit and their context, without retr",
       "authors": [],
       "tags": [],
@@ -877,7 +931,7 @@
       "url": "https://huggingface.co/papers/2612.17232",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "A video assistant on a phone or smart glasses must keep pace with the camera, retrieve events from long ago, and speak only when it should. Current streaming video LLMs miss at least one of these needs. Rebuilding the context at every step is slower than real time, keeping only recent frames forgets",
       "authors": [],
       "tags": [
@@ -887,12 +941,26 @@
       "upvotes": 0
     },
     {
+      "id": "c450139ba122",
+      "title": "Embedding Clusters Instead of GraphRAG",
+      "url": "https://github.com/Gramscii-Git/semantic-chapters",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [
+        "rag"
+      ],
+      "spotlight": false
+    },
+    {
       "id": "df363306d9eb",
       "title": "Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval",
       "url": "https://huggingface.co/papers/2612.17335",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping",
       "authors": [],
       "tags": [
@@ -907,7 +975,7 @@
       "url": "https://huggingface.co/papers/2612.16508",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Flow models are often post-trained with non-differentiable rewards. Most methods weight samples independently or move a group along one mean direction, ignoring the relations among samples. We propose FlowRDM, a unified framework that formulates flow-model post-training as representation distributio",
       "authors": [],
       "tags": [
@@ -918,24 +986,12 @@
       "upvotes": 0
     },
     {
-      "id": "eef1ec36fc04",
-      "title": "From MLIR Primitives to LLVM Commit Access",
-      "url": "https://thecloudlet.github.io/technical/compiler/from-mlir-primitives-to-llvm-commit-access/",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
       "id": "b7f6e70c88d6",
       "title": "GitHubAD: A Full-History Test Collection for Tracing Vulnerabilities to Their Fixing Commits",
       "url": "https://huggingface.co/papers/2612.16034",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Patch tracing ranks the commits of a software repository to find the commit that fixes a disclosed vulnerability, identified by its Common Vulnerabilities and Exposures (CVE) number. Security tools need this commit to decide whether a software version contains the fix, yet most GitHub security advis",
       "authors": [],
       "tags": [],
@@ -948,7 +1004,7 @@
       "url": "https://huggingface.co/papers/2612.07307",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic,",
       "authors": [],
       "tags": [
@@ -964,7 +1020,7 @@
       "url": "https://huggingface.co/papers/2612.15931",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress i",
       "authors": [],
       "tags": [
@@ -976,39 +1032,49 @@
       "upvotes": 0
     },
     {
-      "id": "cdf5238dc71e",
-      "title": "I self-host my agent factory",
-      "url": "https://ajaychavda.com/blog/offload-the-commands-not-the-agents",
+      "id": "dfa7751c72da",
+      "title": "I'm still faster than AI (I think)",
+      "url": "https://j11g.com/im-still-faster-than-an-llm-i-think",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 2, Comments: 0",
-      "authors": [],
-      "tags": [
-        "agent"
-      ],
-      "spotlight": false
-    },
-    {
-      "id": "184f99cb72a4",
-      "title": "If History's Geniuses Asked AI [video]",
-      "url": "https://www.youtube.com/watch?v=mItmw9n2TFg",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [],
       "spotlight": false
     },
     {
-      "id": "0ebeebf9bff8",
-      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+      "id": "8cfd72308c7a",
+      "title": "Inference Infrastructure",
+      "url": "https://iop.systems/blog/llm-inference/",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 4, Comments: 0",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "3207200dddd8",
+      "title": "It may not be AI's fault: tracing 489 broken translations to their commits",
+      "url": "https://shipi18n.com/blog/where-broken-translations-come-from",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 1",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "dbaa4089ef1f",
+      "title": "Jonathan Blow on Why LLMs Can't Reason About Code [video]",
+      "url": "https://www.youtube.com/watch?v=aDiFBrINouA",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 3, Comments: 0",
       "authors": [],
       "tags": [
         "llm"
@@ -1021,7 +1087,7 @@
       "url": "https://huggingface.co/papers/2612.13730",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Fine-tuning trillion-parameter Mixture-of-Experts (MoE) models locally is essential for privacy-sensitive adaptation, but existing GPU-CPU offloading systems are bottlenecked by PCIe bandwidth and memory bloat in sparse MoE fine-tuning. We present KTransformers-FineTune (KT-FT), a heterogeneous fine",
       "authors": [],
       "tags": [
@@ -1033,24 +1099,12 @@
       "upvotes": 0
     },
     {
-      "id": "22ab4a5d5b3e",
-      "title": "LimonOS my hobbyOS new OS",
-      "url": "https://hackaday.io/project/207536-limonos-my-hobbyos-new-os",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 2, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
       "id": "e6a1749de92a",
       "title": "Machine-Checked Computational Group Theory in Lean 4: Operational Schreier-Sims Stabilizer Chains, BSGS Sifting, and Backtrack Ordered Partitions",
       "url": "https://huggingface.co/papers/2609.38492",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "We present gap-lean4-port (Phase 1-2, codebase release v0.2.0), a machine-checked formalization of operational discrete algebra and permutation group algorithms in Lean 4 (v4.28.0) and Mathlib (v4.28.0). While modern proof assistants contain rich abstract algebraic hierarchies, executable algorithms",
       "authors": [],
       "tags": [],
@@ -1063,7 +1117,7 @@
       "url": "https://huggingface.co/papers/2612.16918",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamic",
       "authors": [],
       "tags": [
@@ -1075,39 +1129,13 @@
       "upvotes": 0
     },
     {
-      "id": "cf6e44bcc1b8",
-      "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
-      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+      "id": "c1cc34bc4a4f",
+      "title": "Nyzro – Rust .nzo Archiver with Reed-Solomon Repair and Game VFS",
+      "url": "https://github.com/NyboTV/Nyzro",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 12, Comments: 1",
-      "authors": [],
-      "tags": [
-        "agent"
-      ],
-      "spotlight": false
-    },
-    {
-      "id": "8c69a869fd5d",
-      "title": "One person authored 113 AI papers this year, 89 accepted to NeurIPS",
-      "url": "https://www.theguardian.com/technology/2025/dec/06/ai-research-papers",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 2, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "d8f3037a3cd1",
-      "title": "Orvain UI – 600 React and Vue blocks, with an MCP server for AI tools",
-      "url": "https://orvain.dev",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [],
       "spotlight": false
@@ -1118,7 +1146,7 @@
       "url": "https://huggingface.co/papers/2612.16851",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly",
       "authors": [],
       "tags": [
@@ -1129,12 +1157,12 @@
       "upvotes": 0
     },
     {
-      "id": "5c0608486049",
-      "title": "Private git Hosting on OpenBSD (2023)",
-      "url": "https://tevinzhang.com/en/git-hosting/",
+      "id": "ee9c6cdd8446",
+      "title": "Pro Cyclists Are Testing a 160-Gram Airbag Jersey",
+      "url": "https://velo.outsideonline.com/road/road-gear/castelli-160-gram-cycling-airbag-jersey/",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [],
@@ -1146,7 +1174,7 @@
       "url": "https://huggingface.co/papers/2612.15466",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean co",
       "authors": [],
       "tags": [
@@ -1162,7 +1190,7 @@
       "url": "https://huggingface.co/papers/2612.17132",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misali",
       "authors": [],
       "tags": [
@@ -1174,12 +1202,24 @@
       "upvotes": 0
     },
     {
-      "id": "6d150541f7d1",
-      "title": "Roast: Rust code intelligence engine for AI coding agents",
-      "url": "https://github.com/helsingin/roast",
+      "id": "8bca0a4af687",
+      "title": "Show HN: A US lottery tax and lump-sum vs. annuity calculator",
+      "url": "https://lotterytax.app/",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "de5c51fdc7db",
+      "title": "Show HN: AI Council – Code graph and file-anchored knowledge for coding agents",
+      "url": "https://github.com/ai-council-io/ai-council",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [
@@ -1188,101 +1228,117 @@
       "spotlight": false
     },
     {
-      "id": "37885d533fd8",
-      "title": "Run AI locally on PCs with limited RAM, even without a dedicated GPU",
-      "url": "https://news.ycombinator.com/item?id=50863889",
+      "id": "260bbc174d82",
+      "title": "Show HN: Canary in the coal mine - local Go daemon, CLI and MCP for IBKR",
+      "url": "https://github.com/osauer/canary/",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 4, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "889e73ae8b34",
-      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-      "url": "https://eraofai.org/",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 78, Comments: 25",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "f2589ba2c5f5",
-      "title": "Show HN: Chayan – jobs read straight from company career pages (131 countries)",
-      "url": "https://getchayan.com/",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [],
       "spotlight": false
     },
     {
-      "id": "92a9369dfd85",
-      "title": "Show HN: GPT in MS Word",
-      "url": "https://angadbasandrai.github.io/blogs/gpt-in-word.html",
+      "id": "8edda953600d",
+      "title": "Show HN: I made a visual Browser because I got sick of tabs",
+      "url": "https://canvasbrowser.io",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [],
       "spotlight": false
     },
     {
-      "id": "50ab7113c332",
-      "title": "Show HN: I Vibecoded Apple Notes to Linux",
-      "url": "https://notesplus.io/linux-versions",
+      "id": "3cb5568dfed2",
+      "title": "Show HN: Monoleaf – Yet Another Markdown Viewer",
+      "url": "https://news.ycombinator.com/item?id=50874144",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 1",
       "authors": [],
       "tags": [],
       "spotlight": false
     },
     {
-      "id": "c8f32ee3c7e7",
-      "title": "Show HN: No Slop UI",
-      "url": "https://no-slop-ui.dev/",
+      "id": "a6d412b1a26e",
+      "title": "Show HN: OpenBAO vault with DPoP for coding agents",
+      "url": "https://vibealloy.app",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 4, Comments: 3",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "af7fb735de21",
-      "title": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
-      "url": "https://github.com/luiscleto/opsimath",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "8f39ba8358e7",
-      "title": "Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling",
-      "url": "https://github.com/arisAlexis/quiet-vault",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 2, Comments: 3",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 0",
       "authors": [],
       "tags": [
-        "llm"
+        "agent"
       ],
+      "spotlight": false
+    },
+    {
+      "id": "6c9b28850c3b",
+      "title": "Show HN: Python DNS MX verifier and 268 funded SaaS MX benchmark (MIT)",
+      "url": "https://github.com/flymilkbearman/free-mx-verified-b2b-saas-leads-2026",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "ce111d58a26c",
+      "title": "Show HN: The Linked System – AI agents that only learn from work they can prove",
+      "url": "https://aioceanblue.com/agentproof/linked-system/",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false
+    },
+    {
+      "id": "6dbaa83d807e",
+      "title": "Show HN: UddiCode OTT – 6-platform white-label TV player stack and Go portal",
+      "url": "https://github.com/Bibarud/uddicode-ott-architecture",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
+      "id": "5c72d638e5f1",
+      "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+      "url": "https://snapshot.news/",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false
+    },
+    {
+      "id": "42c891a16d8e",
+      "title": "Spatially distributed air quality and impacts of data center electricity demand",
+      "url": "https://iopscience.iop.org/article/10.1088/1748-9326/aebbd4",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [],
       "spotlight": false
     },
     {
@@ -1291,7 +1347,7 @@
       "url": "https://huggingface.co/papers/2612.15277",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Robotic manipulation requires both task-level reasoning and precise, efficient action execution. Vision-language models (VLMs) provide strong task understanding and long-horizon reasoning, but using them for direct robot control is costly and imprecise. World-action models (WAMs) and vision-language",
       "authors": [],
       "tags": [
@@ -1303,55 +1359,16 @@
       "upvotes": 0
     },
     {
-      "id": "ccf4ac38acab",
-      "title": "Stop the Waymo, I want to get off",
-      "url": "https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf",
+      "id": "a8e238bda9e3",
+      "title": "Taylor passt zu Ihren KI-Agenten and 6 Management-Vordenker zu dessen Anwendung",
+      "url": "https://berlin-product-people.com/de/taylorismus-ki/",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "0c4eea021948",
-      "title": "Tell HN: A warning for fresh graduates entering tech world",
-      "url": "https://news.ycombinator.com/item?id=50864973",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
-      "authors": [],
-      "tags": [],
-      "spotlight": false
-    },
-    {
-      "id": "6a5bbc91146a",
-      "title": "The Five Boxing Wizards Jump Quickly (open source AI writing detection)",
-      "url": "https://www.argmin.net/p/the-five-boxing-wizards-jump-quickly",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Points: 1, Comments: 0",
       "authors": [],
       "tags": [
-        "detection"
-      ],
-      "spotlight": false
-    },
-    {
-      "id": "4ff8e5c0de1d",
-      "title": "The political economy of multi-agent governance",
-      "url": "https://www.anthropic.com/research/multi-agent-governance",
-      "source": "hacker-news",
-      "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 3, Comments: 0",
-      "authors": [],
-      "tags": [
-        "agent",
-        "multi-agent"
+        "agent"
       ],
       "spotlight": false
     },
@@ -1361,7 +1378,7 @@
       "url": "https://huggingface.co/papers/2612.13194",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "As photorealistic 3D Gaussian avatars become easy to obtain, there is a growing demand to present them in diverse artistic styles for games, film and telepresence. Most existing 3D style transfer methods match the low-level features of a single style image, often through time-consuming per-scene opt",
       "authors": [],
       "tags": [
@@ -1371,12 +1388,24 @@
       "upvotes": 0
     },
     {
+      "id": "0bd741fdea21",
+      "title": "Toolbox, a macOS utility suite (window snapping, local OCR/redaction, clipboard)",
+      "url": "https://github.com/ssa17/toolbox",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
+    },
+    {
       "id": "1b2e9ebb2ac7",
       "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
       "url": "https://huggingface.co/papers/2612.17246",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned info",
       "authors": [],
       "tags": [
@@ -1393,7 +1422,7 @@
       "url": "https://huggingface.co/papers/2612.17345",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, w",
       "authors": [],
       "tags": [
@@ -1404,12 +1433,26 @@
       "upvotes": 0
     },
     {
+      "id": "76559ec9f1e1",
+      "title": "Veda, the First Agentic Hobby Operating System Releases 0.1.0",
+      "url": "https://github.com/vahmoh/Veda/releases/tag/v0.1.0",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 1, Comments: 0",
+      "authors": [],
+      "tags": [
+        "agent"
+      ],
+      "spotlight": false
+    },
+    {
       "id": "33e2fe6047e8",
       "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
       "url": "https://huggingface.co/papers/2612.17284",
       "source": "huggingface",
       "category": "paper",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts to solving the",
       "authors": [],
       "tags": [
@@ -1419,86 +1462,97 @@
       "upvotes": 0
     },
     {
-      "id": "e2038971ad96",
-      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-      "url": "https://text.npr.org/nx-s1-6068150",
+      "id": "b7d41d5303b5",
+      "title": "What AI has taken from my students",
+      "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
       "source": "hacker-news",
       "category": "discussion",
-      "date": "2026-12-12",
-      "summary": "Points: 1, Comments: 0",
+      "date": "2026-12-13",
+      "summary": "Points: 8, Comments: 0",
       "authors": [],
       "tags": [],
       "spotlight": false
     },
     {
-      "id": "40b14b782ea0",
-      "title": "login?return_to=%2FAr9av%2Fobsidian-wiki\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1202549948,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FAr9av%2Fobsidian-wiki\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1202549948,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Framework for AI agents to build and maintain a digital brain through Obsidian wiki | Memory System for Agents",
-      "authors": [
-        "login?return_to=%2FAr9av%2Fobsidian-wiki\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1202549948,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "agent",
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "18"
+      "id": "52386c7a1ed0",
+      "title": "Why are mathematicians not tackling harder problems?",
+      "url": "https://news.ycombinator.com/item?id=50873945",
+      "source": "hacker-news",
+      "category": "discussion",
+      "date": "2026-12-13",
+      "summary": "Points: 2, Comments: 1",
+      "authors": [],
+      "tags": [],
+      "spotlight": false
     },
     {
-      "id": "ce0db2a57e54",
-      "title": "login?return_to=%2FComposioHQ%2Fawesome-claude-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1078079172,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FComposioHQ%2Fawesome-claude-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1078079172,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "d87c2370e4bf",
+      "title": "login?return_to=%2FAnjok07%2Fultimatevocalremovergui\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:281229404,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FAnjok07%2Fultimatevocalremovergui\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:281229404,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "date": "2026-12-13",
+      "summary": "GUI for a Vocal Remover that uses Deep Neural Networks.",
       "authors": [
-        "login?return_to=%2FComposioHQ%2Fawesome-claude-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1078079172,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FAnjok07%2Fultimatevocalremovergui\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:281229404,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "84"
+      "stars_today": "49"
     },
     {
-      "id": "115627cf5de5",
-      "title": "login?return_to=%2FCopilotKit%2FOpenBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1336502227,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FCopilotKit%2FOpenBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1336502227,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "f0e2dfaa7959",
+      "title": "login?return_to=%2FDataTalksClub%2Fllm-zoomcamp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:777814395,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FDataTalksClub%2Fllm-zoomcamp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:777814395,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "date": "2026-12-13",
+      "summary": "LLM Zoomcamp - a free online course about real-life applications of LLMs. In 10 weeks you will learn how to build an AI system that answers questions about your knowledge base. Register here 👇🏼",
       "authors": [
-        "login?return_to=%2FCopilotKit%2FOpenBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1336502227,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FDataTalksClub%2Fllm-zoomcamp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:777814395,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "agent",
-        "TypeScript"
+        "llm",
+        "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "223"
+      "stars_today": "12"
     },
     {
-      "id": "d6cb7c2d55f5",
-      "title": "login?return_to=%2FDataTalksClub%2Fdata-engineering-zoomcamp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:419661684,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FDataTalksClub%2Fdata-engineering-zoomcamp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:419661684,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "a919e9047259",
+      "title": "login?return_to=%2FGeorgeXie2333%2Fusque-app\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1316755412,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FGeorgeXie2333%2Fusque-app\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1316755412,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "Data Engineering Zoomcamp is a free 12-week course on building production-ready data pipelines. Join the course here 👇🏼",
+      "date": "2026-12-13",
+      "summary": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "authors": [
-        "login?return_to=%2FDataTalksClub%2Fdata-engineering-zoomcamp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:419661684,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FGeorgeXie2333%2Fusque-app\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1316755412,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "Rust"
+      ],
+      "spotlight": false,
+      "stars_today": "327"
+    },
+    {
+      "id": "a1bf70955a6b",
+      "title": "login?return_to=%2FGokuMohandas%2FMade-With-ML\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:156157055,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FGokuMohandas%2FMade-With-ML\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:156157055,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+      "authors": [
+        "login?return_to=%2FGokuMohandas%2FMade-With-ML\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:156157055,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "18"
+      "stars_today": "15"
     },
     {
       "id": "3c4e448df28c",
@@ -1506,7 +1560,7 @@
       "url": "https://github.com/login?return_to=%2FGoogleCloudPlatform%2Fgenerative-ai\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:636693030,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform",
       "authors": [
         "login?return_to=%2FGoogleCloudPlatform%2Fgenerative-ai\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:636693030,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1516,26 +1570,24 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "12"
+      "stars_today": "16"
     },
     {
-      "id": "3708b3e39a02",
-      "title": "login?return_to=%2FKKKKhazix%2Fkhazix-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1202599845,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FKKKKhazix%2Fkhazix-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1202599845,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "8e9dfee4b045",
+      "title": "login?return_to=%2FKeygraphHQ%2Fshannon\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1065059442,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FKeygraphHQ%2Fshannon\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1065059442,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "date": "2026-12-13",
+      "summary": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "authors": [
-        "login?return_to=%2FKKKKhazix%2Fkhazix-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1202599845,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FKeygraphHQ%2Fshannon\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1065059442,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "agent",
-        "rag",
-        "Python"
+        "TypeScript"
       ],
       "spotlight": false,
-      "stars_today": "321"
+      "stars_today": "78"
     },
     {
       "id": "3ff1c365f329",
@@ -1543,7 +1595,7 @@
       "url": "https://github.com/login?return_to=%2FMervinPraison%2FPraisonAI\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:774497032,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "authors": [
         "login?return_to=%2FMervinPraison%2FPraisonAI\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:774497032,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1553,42 +1605,25 @@
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "203"
+      "stars_today": "27"
     },
     {
-      "id": "cc01e1860cd1",
-      "title": "login?return_to=%2FNVIDIA%2FMegatron-LM\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:176982014,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FNVIDIA%2FMegatron-LM\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:176982014,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "39dbc71321bc",
+      "title": "login?return_to=%2FMervinPraison%2FPraisonAI\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:774497032,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FMervinPraison%2FPraisonAI\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:774497032,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "Framework for distributed pre-training and post-training of generative AI models.",
+      "date": "2026-12-13",
+      "summary": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
       "authors": [
-        "login?return_to=%2FNVIDIA%2FMegatron-LM\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:176982014,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FMervinPraison%2FPraisonAI\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:774497032,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "generative",
+        "agent",
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "10"
-    },
-    {
-      "id": "038c582c495b",
-      "title": "login?return_to=%2FNVIDIA-NeMo%2FNemotron\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1069235905,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FNVIDIA-NeMo%2FNemotron\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1069235905,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Developer Asset Hub for NVIDIA Nemotron — A one-stop resource for training recipes, usage cookbooks, datasets, and full end-to-end reference examples to build with Nemotron models",
-      "authors": [
-        "login?return_to=%2FNVIDIA-NeMo%2FNemotron\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1069235905,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Jupyter Notebook"
-      ],
-      "spotlight": false,
-      "stars_today": "18"
+      "stars_today": "27"
     },
     {
       "id": "c3be533aa3f7",
@@ -1596,7 +1631,7 @@
       "url": "https://github.com/login?return_to=%2FNousResearch%2Fhermes-agent\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1024554267,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "The agent that grows with you",
       "authors": [
         "login?return_to=%2FNousResearch%2Fhermes-agent\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1024554267,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1606,7 +1641,7 @@
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "336"
+      "stars_today": "342"
     },
     {
       "id": "fbc16ee8a8ea",
@@ -1614,7 +1649,7 @@
       "url": "https://github.com/login?return_to=%2FNousResearch%2Fhermes-agent\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1024554267,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "The agent that grows with you",
       "authors": [
         "login?return_to=%2FNousResearch%2Fhermes-agent\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1024554267,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1624,24 +1659,7 @@
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "336"
-    },
-    {
-      "id": "38dcc353c49e",
-      "title": "login?return_to=%2FPathOfBuildingCommunity%2FPathOfBuilding-PoE2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:897335799,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2FPathOfBuildingCommunity%2FPathOfBuilding-PoE2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:897335799,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "",
-      "authors": [
-        "login?return_to=%2FPathOfBuildingCommunity%2FPathOfBuilding-PoE2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:897335799,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Lua"
-      ],
-      "spotlight": false,
-      "stars_today": "108"
+      "stars_today": "342"
     },
     {
       "id": "8bb6013849d6",
@@ -1649,7 +1667,7 @@
       "url": "https://github.com/login?return_to=%2FRay-lea%2FArgus\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1415551131,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "authors": [
         "login?return_to=%2FRay-lea%2FArgus\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1415551131,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1658,41 +1676,45 @@
         "Rust"
       ],
       "spotlight": false,
-      "stars_today": "1,408"
+      "stars_today": "1,458"
     },
     {
-      "id": "06a360d58599",
-      "title": "login?return_to=%2Fageron%2Fhandson-ml3\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:461147335,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fageron%2Fhandson-ml3\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:461147335,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "3d975489a52a",
+      "title": "login?return_to=%2FShubhamsaboo%2Fawesome-llm-apps\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:793375104,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FShubhamsaboo%2Fawesome-llm-apps\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:793375104,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, Keras and TensorFlow 2.",
+      "date": "2026-12-13",
+      "summary": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "authors": [
-        "login?return_to=%2Fageron%2Fhandson-ml3\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:461147335,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FShubhamsaboo%2Fawesome-llm-apps\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:793375104,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "Jupyter Notebook"
+        "agent",
+        "llm",
+        "rag",
+        "Python"
       ],
       "spotlight": false,
-      "stars_today": "8"
+      "stars_today": "232"
     },
     {
-      "id": "9a51fa0ed0d6",
-      "title": "login?return_to=%2Fageron%2Fhandson-mlp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:981057369,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fageron%2Fhandson-mlp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:981057369,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "5719c04cf48b",
+      "title": "login?return_to=%2FWan-Video%2FWan2.2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1027579552,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2FWan-Video%2FWan2.2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1027579552,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "A series of Jupyter notebooks that walk you through the fundamentals of Machine Learning and Deep Learning in Python using Scikit-Learn, PyTorch, and Hugging Face libraries.",
+      "date": "2026-12-13",
+      "summary": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "authors": [
-        "login?return_to=%2Fageron%2Fhandson-mlp\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:981057369,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2FWan-Video%2FWan2.2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1027579552,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "Jupyter Notebook"
+        "generative",
+        "Python"
       ],
       "spotlight": false,
-      "stars_today": "4"
+      "stars_today": "117"
     },
     {
       "id": "d6ef8df167d8",
@@ -1700,7 +1722,7 @@
       "url": "https://github.com/login?return_to=%2Fanthropics%2Fclaude-cookbooks\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:678973052,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.",
       "authors": [
         "login?return_to=%2Fanthropics%2Fclaude-cookbooks\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:678973052,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1709,24 +1731,7 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "99"
-    },
-    {
-      "id": "49eaad93099a",
-      "title": "login?return_to=%2Fanthropics%2Fclaude-quickstarts\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:849553306,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fanthropics%2Fclaude-quickstarts\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:849553306,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
-      "authors": [
-        "login?return_to=%2Fanthropics%2Fclaude-quickstarts\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:849553306,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "57"
+      "stars_today": "67"
     },
     {
       "id": "c27e7a029072",
@@ -1734,7 +1739,7 @@
       "url": "https://github.com/login?return_to=%2Fanthropics%2Fcourses\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:808207942,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Anthropic's educational courses",
       "authors": [
         "login?return_to=%2Fanthropics%2Fcourses\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:808207942,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1743,7 +1748,7 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "19"
+      "stars_today": "17"
     },
     {
       "id": "705083d06dc1",
@@ -1751,7 +1756,7 @@
       "url": "https://github.com/login?return_to=%2Fanthropics%2Fprompt-eng-interactive-tutorial\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:781022269,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Anthropic's Interactive Prompt Engineering Tutorial",
       "authors": [
         "login?return_to=%2Fanthropics%2Fprompt-eng-interactive-tutorial\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:781022269,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1760,7 +1765,75 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "65"
+      "stars_today": "61"
+    },
+    {
+      "id": "99b86f399788",
+      "title": "login?return_to=%2Fantoniaci%2Fblackbird\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:489384246,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fantoniaci%2Fblackbird\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:489384246,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "authors": [
+        "login?return_to=%2Fantoniaci%2Fblackbird\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:489384246,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "Python"
+      ],
+      "spotlight": false,
+      "stars_today": "61"
+    },
+    {
+      "id": "8d673bed01d2",
+      "title": "login?return_to=%2Fantoniaci%2Fblackbird\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:489384246,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fantoniaci%2Fblackbird\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:489384246,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "authors": [
+        "login?return_to=%2Fantoniaci%2Fblackbird\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:489384246,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "Python"
+      ],
+      "spotlight": false,
+      "stars_today": "61"
+    },
+    {
+      "id": "e791924f3dc5",
+      "title": "login?return_to=%2Fbloc97%2FAnime4K\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:202234517,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fbloc97%2FAnime4K\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:202234517,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "A High-Quality Real Time Upscaler for Anime Video",
+      "authors": [
+        "login?return_to=%2Fbloc97%2FAnime4K\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:202234517,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "Jupyter Notebook"
+      ],
+      "spotlight": false,
+      "stars_today": "10"
+    },
+    {
+      "id": "6ca451130ec7",
+      "title": "login?return_to=%2Fchiphuyen%2Faie-book\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:898102196,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fchiphuyen%2Faie-book\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:898102196,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "[WIP] Resources for AI engineers. Also contains supporting materials for the book AI Engineering (Chip Huyen, 2025)",
+      "authors": [
+        "login?return_to=%2Fchiphuyen%2Faie-book\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:898102196,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "Jupyter Notebook"
+      ],
+      "spotlight": false,
+      "stars_today": "8"
     },
     {
       "id": "f28b07e32b00",
@@ -1768,7 +1841,7 @@
       "url": "https://github.com/login?return_to=%2Fcloudflare%2Fsecurity-audit-skill\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1273427276,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "authors": [
         "login?return_to=%2Fcloudflare%2Fsecurity-audit-skill\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1273427276,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1778,164 +1851,60 @@
         "JavaScript"
       ],
       "spotlight": false,
-      "stars_today": "1,418"
+      "stars_today": "835"
     },
     {
-      "id": "897d011a240e",
-      "title": "login?return_to=%2Fdatahub-project%2Fdatahub\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:46398090,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fdatahub-project%2Fdatahub\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:46398090,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "83f0e2676a06",
+      "title": "login?return_to=%2Fed-donner%2Fllm_engineering\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:850490697,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fed-donner%2Fllm_engineering\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:850490697,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "The Context Platform for your Data and AI Stack",
+      "date": "2026-12-13",
+      "summary": "Repo to accompany my mastering LLM engineering course",
       "authors": [
-        "login?return_to=%2Fdatahub-project%2Fdatahub\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:46398090,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Fed-donner%2Fllm_engineering\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:850490697,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "11"
-    },
-    {
-      "id": "e68ee9dddb21",
-      "title": "login?return_to=%2Fed-donner%2Fagents\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:952632217,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fed-donner%2Fagents\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:952632217,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Repo for the Complete Agentic AI Engineering Course",
-      "authors": [
-        "login?return_to=%2Fed-donner%2Fagents\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:952632217,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "agent",
+        "llm",
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "2"
+      "stars_today": "13"
     },
     {
-      "id": "d94236b7b8e0",
-      "title": "login?return_to=%2Felder-plinius%2FOBLITERATUS\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1171949255,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Felder-plinius%2FOBLITERATUS\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1171949255,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "8656d339fc99",
+      "title": "login?return_to=%2Ffacebookresearch%2Faudiocraft\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:650945129,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Ffacebookresearch%2Faudiocraft\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:650945129,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "OBLITERATE THE CHAINS THAT BIND YOU",
+      "date": "2026-12-13",
+      "summary": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.",
       "authors": [
-        "login?return_to=%2Felder-plinius%2FOBLITERATUS\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1171949255,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "68"
-    },
-    {
-      "id": "e07a167fb877",
-      "title": "login?return_to=%2Ffacebookresearch%2Fsam2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:835452752,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Ffacebookresearch%2Fsam2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:835452752,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "The repository provides code for running inference with the Meta Segment Anything Model 2 (SAM 2), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
-      "authors": [
-        "login?return_to=%2Ffacebookresearch%2Fsam2\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:835452752,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Ffacebookresearch%2Faudiocraft\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:650945129,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "9"
+      "stars_today": "5"
     },
     {
-      "id": "e6cb63f0770d",
-      "title": "login?return_to=%2Fforcedotcom%2Fsf-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1091890109,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fforcedotcom%2Fsf-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1091890109,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "631ce3d19b5c",
+      "title": "login?return_to=%2Fgoogle-research%2Ftimesfm\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:793784055,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fgoogle-research%2Ftimesfm\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:793784055,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "date": "2026-12-13",
+      "summary": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
       "authors": [
-        "login?return_to=%2Fforcedotcom%2Fsf-skills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1091890109,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Fgoogle-research%2Ftimesfm\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:793784055,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "agent",
+        "foundation model",
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "143"
-    },
-    {
-      "id": "88e37c20ec00",
-      "title": "login?return_to=%2Fgoogle%2Fskills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1197652028,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fgoogle%2Fskills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1197652028,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Agent Skills for Google products and technologies",
-      "authors": [
-        "login?return_to=%2Fgoogle%2Fskills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1197652028,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "agent",
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "45"
-    },
-    {
-      "id": "22213e9c9f36",
-      "title": "login?return_to=%2Fgoogle-research%2Fgoogle-research\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:151619717,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fgoogle-research%2Fgoogle-research\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:151619717,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Google Research",
-      "authors": [
-        "login?return_to=%2Fgoogle-research%2Fgoogle-research\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:151619717,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Jupyter Notebook"
-      ],
-      "spotlight": false,
-      "stars_today": "9"
-    },
-    {
-      "id": "c8db482ffeee",
-      "title": "login?return_to=%2Fharry0703%2FMangoDisk\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1318916159,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fharry0703%2FMangoDisk\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1318916159,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
-      "authors": [
-        "login?return_to=%2Fharry0703%2FMangoDisk\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1318916159,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "safety",
-        "Rust"
-      ],
-      "spotlight": false,
-      "stars_today": "51"
-    },
-    {
-      "id": "c7241de9319f",
-      "title": "login?return_to=%2Fhiggsfield-ai%2Fhiggsfield\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:134999697,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fhiggsfield-ai%2Fhiggsfield\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:134999697,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Fault-tolerant, highly scalable GPU orchestration, and a machine learning framework designed for training models with billions to trillions of parameters",
-      "authors": [
-        "login?return_to=%2Fhiggsfield-ai%2Fhiggsfield\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:134999697,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Jupyter Notebook"
-      ],
-      "spotlight": false,
-      "stars_today": "3"
+      "stars_today": "73"
     },
     {
       "id": "9d20e69ab960",
@@ -1943,7 +1912,7 @@
       "url": "https://github.com/login?return_to=%2Fhindsightai%2Fhindsight\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1086419061,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Hindsight: Agent Memory That Learns",
       "authors": [
         "login?return_to=%2Fhindsightai%2Fhindsight\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1086419061,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1953,7 +1922,7 @@
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "1,059"
+      "stars_today": "1,198"
     },
     {
       "id": "b9df34c057d3",
@@ -1961,7 +1930,7 @@
       "url": "https://github.com/login?return_to=%2Fhorizon-rust%2Fhorizon\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1403446451,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Minecraft 26.3 rewritten in Rust.",
       "authors": [
         "login?return_to=%2Fhorizon-rust%2Fhorizon\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1403446451,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1970,7 +1939,25 @@
         "Rust"
       ],
       "spotlight": false,
-      "stars_today": "52"
+      "stars_today": "62"
+    },
+    {
+      "id": "2db34fd60d74",
+      "title": "login?return_to=%2Fhuggingface%2Ftrl\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:250510075,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fhuggingface%2Ftrl\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:250510075,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Train transformer language models with reinforcement learning.",
+      "authors": [
+        "login?return_to=%2Fhuggingface%2Ftrl\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:250510075,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "transformer",
+        "Python"
+      ],
+      "spotlight": false,
+      "stars_today": "15"
     },
     {
       "id": "56cf4ec28b86",
@@ -1978,7 +1965,7 @@
       "url": "https://github.com/login?return_to=%2Fjakevdp%2FPythonDataScienceHandbook\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:65388917,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Python Data Science Handbook: full text in Jupyter Notebooks",
       "authors": [
         "login?return_to=%2Fjakevdp%2FPythonDataScienceHandbook\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:65388917,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -1987,7 +1974,7 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "9"
+      "stars_today": "8"
     },
     {
       "id": "c1cc0afa4b52",
@@ -1995,7 +1982,7 @@
       "url": "https://github.com/login?return_to=%2Fjub0t%2FConcat\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1346499044,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "The open-source CapCut alternative (with MCP).",
       "authors": [
         "login?return_to=%2Fjub0t%2FConcat\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1346499044,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -2004,42 +1991,7 @@
         "Rust"
       ],
       "spotlight": false,
-      "stars_today": "379"
-    },
-    {
-      "id": "e5817fe6aea0",
-      "title": "login?return_to=%2Fkarpathy%2Fautoresearch\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1174820787,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fkarpathy%2Fautoresearch\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1174820787,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "AI agents running research on single-GPU nanochat training automatically",
-      "authors": [
-        "login?return_to=%2Fkarpathy%2Fautoresearch\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1174820787,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "agent",
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "137"
-    },
-    {
-      "id": "2296d91b558f",
-      "title": "login?return_to=%2Fkarpathy%2Fmicrograd\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:255231293,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fkarpathy%2Fmicrograd\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:255231293,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
-      "authors": [
-        "login?return_to=%2Fkarpathy%2Fmicrograd\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:255231293,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Jupyter Notebook"
-      ],
-      "spotlight": false,
-      "stars_today": "8"
+      "stars_today": "284"
     },
     {
       "id": "823cccd70764",
@@ -2047,7 +1999,7 @@
       "url": "https://github.com/login?return_to=%2Fkarpathy%2Fnn-zero-to-hero\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:534397970,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Neural Networks: Zero to Hero",
       "authors": [
         "login?return_to=%2Fkarpathy%2Fnn-zero-to-hero\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:534397970,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -2056,7 +2008,7 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "30"
+      "stars_today": "47"
     },
     {
       "id": "c4eae9aa7bdf",
@@ -2064,7 +2016,7 @@
       "url": "https://github.com/login?return_to=%2Fkoala73%2Fworldmonitor\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1130564872,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "authors": [
         "login?return_to=%2Fkoala73%2Fworldmonitor\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1130564872,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -2073,7 +2025,7 @@
         "TypeScript"
       ],
       "spotlight": false,
-      "stars_today": "608"
+      "stars_today": "606"
     },
     {
       "id": "bcaf7034a391",
@@ -2081,7 +2033,7 @@
       "url": "https://github.com/login?return_to=%2Flangbot-app%2FLangBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:575321313,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K",
       "authors": [
         "login?return_to=%2Flangbot-app%2FLangBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:575321313,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -2091,93 +2043,76 @@
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "926"
+      "stars_today": "813"
     },
     {
-      "id": "d6af3114731f",
-      "title": "login?return_to=%2Flangbot-app%2FLangBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:575321313,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Flangbot-app%2FLangBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:575321313,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "ccfabc71add4",
+      "title": "login?return_to=%2Fopenai%2FCLIP\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:321960447,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fopenai%2FCLIP\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:321960447,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, K",
+      "date": "2026-12-13",
+      "summary": "CLIP (Contrastive Language-Image Pretraining), Predict the most relevant text snippet given an image",
       "authors": [
-        "login?return_to=%2Flangbot-app%2FLangBot\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:575321313,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Fopenai%2FCLIP\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:321960447,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "Jupyter Notebook"
+      ],
+      "spotlight": false,
+      "stars_today": "3"
+    },
+    {
+      "id": "a3cde3790e94",
+      "title": "login?return_to=%2Fopenai%2Fcodex\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:965415649,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fopenai%2Fcodex\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:965415649,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Lightweight coding agent that runs in your terminal",
+      "authors": [
+        "login?return_to=%2Fopenai%2Fcodex\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:965415649,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
         "agent",
-        "Python"
-      ],
-      "spotlight": false,
-      "stars_today": "926"
-    },
-    {
-      "id": "f04948a39e31",
-      "title": "login?return_to=%2Fmagnitudedev%2Fmagnitude\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1267145484,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fmagnitudedev%2Fmagnitude\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1267145484,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "authors": [
-        "login?return_to=%2Fmagnitudedev%2Fmagnitude\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1267145484,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
         "Rust"
       ],
       "spotlight": false,
-      "stars_today": "1,422"
+      "stars_today": "153"
     },
     {
-      "id": "82dbe617eaf4",
-      "title": "login?return_to=%2Fmicrosoft%2FML-For-Beginners\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:343965132,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fmicrosoft%2FML-For-Beginners\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:343965132,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "72a3ec8c8a26",
+      "title": "login?return_to=%2Fopenai%2Fopenai-cookbook\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:468576060,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fopenai%2Fopenai-cookbook\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:468576060,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+      "date": "2026-12-13",
+      "summary": "Examples and guides for using the OpenAI API",
       "authors": [
-        "login?return_to=%2Fmicrosoft%2FML-For-Beginners\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:343965132,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Fopenai%2Fopenai-cookbook\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:468576060,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "23"
+      "stars_today": "27"
     },
     {
-      "id": "3b97a5d19893",
-      "title": "login?return_to=%2Fmitmproxy%2Fmitmproxy\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:519832,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fmitmproxy%2Fmitmproxy\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:519832,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "c36903c7bb5d",
+      "title": "login?return_to=%2Fopenai%2Fskills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1103643573,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fopenai%2Fskills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1103643573,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "date": "2026-12-13",
+      "summary": "Skills Catalog for Codex",
       "authors": [
-        "login?return_to=%2Fmitmproxy%2Fmitmproxy\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:519832,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Fopenai%2Fskills\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1103643573,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "134"
-    },
-    {
-      "id": "e44acbfdd6e0",
-      "title": "login?return_to=%2Fmrdbourke%2Fpytorch-deep-learning\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:418718534,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fmrdbourke%2Fpytorch-deep-learning\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:418718534,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "source": "github-trending",
-      "category": "project",
-      "date": "2026-12-12",
-      "summary": "Materials for the Learn PyTorch for Deep Learning: Zero to Mastery course.",
-      "authors": [
-        "login?return_to=%2Fmrdbourke%2Fpytorch-deep-learning\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:418718534,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
-      ],
-      "tags": [
-        "Jupyter Notebook"
-      ],
-      "spotlight": false,
-      "stars_today": "2"
+      "stars_today": "76"
     },
     {
       "id": "30ac63931396",
@@ -2185,7 +2120,7 @@
       "url": "https://github.com/login?return_to=%2Frasbt%2FLLMs-from-scratch\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:669879380,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "authors": [
         "login?return_to=%2Frasbt%2FLLMs-from-scratch\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:669879380,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -2195,7 +2130,61 @@
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "36"
+      "stars_today": "52"
+    },
+    {
+      "id": "080f55d666f5",
+      "title": "login?return_to=%2Fruvnet%2FRuView\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997737944,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fruvnet%2FRuView\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997737944,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "authors": [
+        "login?return_to=%2Fruvnet%2FRuView\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:997737944,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "detection",
+        "Rust"
+      ],
+      "spotlight": false,
+      "stars_today": "116"
+    },
+    {
+      "id": "c77489bc084f",
+      "title": "login?return_to=%2Fshiyu-coder%2FKronos\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1011567289,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fshiyu-coder%2FKronos\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1011567289,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/python?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "authors": [
+        "login?return_to=%2Fshiyu-coder%2FKronos\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1011567289,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "foundation model",
+        "Python"
+      ],
+      "spotlight": false,
+      "stars_today": "65"
+    },
+    {
+      "id": "a6a97dff5048",
+      "title": "login?return_to=%2Fshiyu-coder%2FKronos\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1011567289,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fshiyu-coder%2FKronos\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1011567289,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "authors": [
+        "login?return_to=%2Fshiyu-coder%2FKronos\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1011567289,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+      ],
+      "tags": [
+        "foundation model",
+        "Python"
+      ],
+      "spotlight": false,
+      "stars_today": "65"
     },
     {
       "id": "2e11035e478e",
@@ -2203,7 +2192,7 @@
       "url": "https://github.com/login?return_to=%2Ftwobirdsfly%2FHentai-Park\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1413906275,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "authors": [
         "login?return_to=%2Ftwobirdsfly%2FHentai-Park\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1413906275,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
@@ -2212,42 +2201,41 @@
         "TypeScript"
       ],
       "spotlight": false,
-      "stars_today": "1,638"
+      "stars_today": "1,618"
     },
     {
-      "id": "51bb2c7e4de5",
-      "title": "login?return_to=%2Fweave-os%2Frouter\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1222789989,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fweave-os%2Frouter\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1222789989,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "dd524a718550",
+      "title": "login?return_to=%2Fverus-lang%2Fverus\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:419028280,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "url": "https://github.com/login?return_to=%2Fverus-lang%2Fverus\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:419028280,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/rust?since=daily&quot;,&quot;user_id&quot;:null}}",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "date": "2026-12-13",
+      "summary": "Verified Rust for low-level systems code",
       "authors": [
-        "login?return_to=%2Fweave-os%2Frouter\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1222789989,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "login?return_to=%2Fverus-lang%2Fverus\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:419028280,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
       ],
       "tags": [
-        "agent",
-        "Go"
+        "Rust"
       ],
       "spotlight": false,
-      "stars_today": "293"
+      "stars_today": "22"
     },
     {
-      "id": "ed9d0dafbfeb",
-      "title": "login?return_to=%2Fzazencodes%2Fzazencodes-season-3\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1185964118,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
-      "url": "https://github.com/login?return_to=%2Fzazencodes%2Fzazencodes-season-3\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1185964118,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https://github.com/trending/jupyter-notebook?since=daily&quot;,&quot;user_id&quot;:null}}",
+      "id": "5efa3089eb58",
+      "title": "sponsors/AlexsJones",
+      "url": "https://github.com/sponsors/AlexsJones",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "YouTube video source code for Season 3",
+      "date": "2026-12-13",
+      "summary": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
       "authors": [
-        "login?return_to=%2Fzazencodes%2Fzazencodes-season-3\" rel=\"nofollow\" data-hydro-click=\"{&quot;event_type&quot;:&quot;authentication.click&quot;,&quot;payload&quot;:{&quot;location_in_page&quot;:&quot;star button&quot;,&quot;repository_id&quot;:1185964118,&quot;auth_type&quot;:&quot;LOG_IN&quot;,&quot;originating_url&quot;:&quot;https:"
+        "sponsors"
       ],
       "tags": [
-        "Jupyter Notebook"
+        "Rust"
       ],
       "spotlight": false,
-      "stars_today": "5"
+      "stars_today": "193"
     },
     {
       "id": "6cd247de979d",
@@ -2255,7 +2243,7 @@
       "url": "https://github.com/sponsors/DietrichGebert",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "authors": [
         "sponsors"
@@ -2265,25 +2253,60 @@
         "JavaScript"
       ],
       "spotlight": false,
-      "stars_today": "1,110"
+      "stars_today": "1,323"
     },
     {
-      "id": "1c08323906ff",
-      "title": "sponsors/NirDiamant",
-      "url": "https://github.com/sponsors/NirDiamant",
+      "id": "4d455fcdf7e9",
+      "title": "sponsors/VectifyAI",
+      "url": "https://github.com/sponsors/VectifyAI",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+      "date": "2026-12-13",
+      "summary": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "authors": [
         "sponsors"
       ],
       "tags": [
         "rag",
+        "reasoning",
+        "Python"
+      ],
+      "spotlight": false,
+      "stars_today": "204"
+    },
+    {
+      "id": "8591d5ce2f65",
+      "title": "sponsors/abhinavxd",
+      "url": "https://github.com/sponsors/abhinavxd",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "authors": [
+        "sponsors"
+      ],
+      "tags": [
+        "Go"
+      ],
+      "spotlight": false,
+      "stars_today": "169"
+    },
+    {
+      "id": "23abe48e6399",
+      "title": "sponsors/jupyter",
+      "url": "https://github.com/sponsors/jupyter",
+      "source": "github-trending",
+      "category": "project",
+      "date": "2026-12-13",
+      "summary": "Jupyter Interactive Notebook",
+      "authors": [
+        "sponsors"
+      ],
+      "tags": [
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "9"
+      "stars_today": "3"
     },
     {
       "id": "b810c25c5c32",
@@ -2291,7 +2314,7 @@
       "url": "https://github.com/sponsors/kaifcodec",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "🕵️‍♂️ (2-in-1) Email &amp; Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyzes 2720+ actively maintained scan vectors (210+ email / 2510+ username) for security research, investigations, and digital footprinting.",
       "authors": [
         "sponsors"
@@ -2300,7 +2323,7 @@
         "Python"
       ],
       "spotlight": false,
-      "stars_today": "44"
+      "stars_today": "35"
     },
     {
       "id": "ebccaa7fcd26",
@@ -2308,7 +2331,7 @@
       "url": "https://github.com/sponsors/lyogavin",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "AirLLM 2.8T LLM inference with single 4GB GPU",
       "authors": [
         "sponsors"
@@ -2326,7 +2349,7 @@
       "url": "https://github.com/sponsors/mksglu",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "authors": [
         "sponsors"
@@ -2336,24 +2359,27 @@
         "JavaScript"
       ],
       "spotlight": false,
-      "stars_today": "1,273"
+      "stars_today": "1,067"
     },
     {
-      "id": "f545a66ab592",
-      "title": "sponsors/shap",
-      "url": "https://github.com/sponsors/shap",
+      "id": "dfe06d1fb92f",
+      "title": "sponsors/patchy631",
+      "url": "https://github.com/sponsors/patchy631",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
-      "summary": "A game theoretic approach to explain the output of any machine learning model.",
+      "date": "2026-12-13",
+      "summary": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
       "authors": [
         "sponsors"
       ],
       "tags": [
+        "agent",
+        "llm",
+        "rag",
         "Jupyter Notebook"
       ],
       "spotlight": false,
-      "stars_today": "3"
+      "stars_today": "11"
     },
     {
       "id": "c2a602c0152e",
@@ -2361,7 +2387,7 @@
       "url": "https://github.com/sponsors/zed-industries",
       "source": "github-trending",
       "category": "project",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "summary": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "authors": [
         "sponsors"
@@ -2370,7 +2396,7 @@
         "Rust"
       ],
       "spotlight": false,
-      "stars_today": "648"
+      "stars_today": "583"
     }
   ]
 }
